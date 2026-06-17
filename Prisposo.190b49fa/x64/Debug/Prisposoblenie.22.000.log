@@ -1,0 +1,20 @@
+﻿  assembly.cpp
+  main.cpp
+  napravlyayushchaya.cpp
+  osnovanie.cpp
+  params.cpp
+  PrisposoblenieUI.cpp
+C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,53): warning C4275: non dll-interface class 'std::exception' used as base for dll-interface class 'NXOpen::NXException'
+  (compiling source file 'PrisposoblenieUI.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      see declaration of 'std::exception'
+      C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,27):
+      see declaration of 'NXOpen::NXException'
+  
+C:\nx\Prisposoblenie.22.000\PrisposoblenieUI.cpp(72,23): warning C4101: 'ex': unreferenced local variable
+  prizma_levaya.cpp
+  prizma_pravaya.cpp
+  vtulka.cpp
+  Generating Code...
+     Creating library C:\nx\Prisposoblenie.22.000\x64\Debug\Prisposoblenie.22.000.lib and object C:\nx\Prisposoblenie.22.000\x64\Debug\Prisposoblenie.22.000.exp
+  Prisposoblenie.22.000.vcxproj -> C:\nx\Prisposoblenie.22.000\x64\Debug\Prisposoblenie.22.000.dll
